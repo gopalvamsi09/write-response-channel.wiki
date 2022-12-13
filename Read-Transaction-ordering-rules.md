@@ -1,1 +1,1 @@
-Every address has the ID tag
+Every read address has the ID tag and the read data has the corresponding ID tag. For each address, the valid and ready signal should be asserted then only after the read address cycle the read data transactions be performed.  
