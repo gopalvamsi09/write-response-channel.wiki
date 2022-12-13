@@ -65,4 +65,6 @@ The responses are signaled by :
 
 **DECERR :** Decode error. This response indicates the interconnect cannot successful decode a slave access. If the interconnect cannot decode the slave, it must return decode error. This makes that the interconnect connect with the default slave and this default slave returns the DECERR response.  
 
+The AXI protocol says that the all transfers in transactions must be performed if an error condition occur. Any component with DECERR must meet this requirement. 
+
 
