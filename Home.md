@@ -1,6 +1,6 @@
 # Write Response Channel  
 
-A slave uses the write response channel to respond to the write transactions. All write transactions have the completion signaling on write response channel. The write response is signaled for entire transaction but not for the individual transfers.
+A slave uses the write response channel to respond to the write transactions. All write transactions have the completion signaling on write response channel. The write response is signaled for entire transaction but not for the individual transfers. The slave uses the Write Response (B) channel, to confirm that the write transaction has completed once all WDATA has been received. 
 
 ![image](https://user-images.githubusercontent.com/113415528/207226719-307e4047-7003-4a60-afcf-89ed96022fef.png)
 
