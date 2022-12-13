@@ -35,7 +35,7 @@ The responses are signaled by :
 |0b10|SLVERR|
 |0b11|DECERR|  
 
-** Write & Read Responses :**  
+**Write & Read Responses :**  
 
 |Response|Description|
 |:------------|:--------| 
